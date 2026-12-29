@@ -1,0 +1,10 @@
+{
+  "changelog": "2.6.0: theme checks for updates daily and installs them automatically, with a SHA-256 integrity check.",
+  "name": "yBox",
+  "version": "2.6.0",
+  "download_url": "https://raw.githubusercontent.com/claude-ybox/ybox-theme/main/dist/ybox-theme.zip",
+  "sha256": "ce8d82f131551b4cf4ca2696b8641c615d67f7dc752a0d1f797ff0d517c667fc",
+  "requires": "6.0",
+  "requires_php": "7.4",
+  "released": "2026-12-29"
+}
